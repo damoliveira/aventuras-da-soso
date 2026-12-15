@@ -1,0 +1,1093 @@
+fileFormatVersion: 2
+guid: dd71c65ab8c002c4fab49c1684dd1bfb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3691075004242542794
+    second: assets_fase_daniel_0
+  - first:
+      213: 3251996167172902190
+    second: assets_fase_daniel_1
+  - first:
+      213: 5876637093963469835
+    second: assets_fase_daniel_2
+  - first:
+      213: -4839427193735485205
+    second: assets_fase_daniel_3
+  - first:
+      213: -8628614238196403756
+    second: assets_fase_daniel_4
+  - first:
+      213: -3832662485620392436
+    second: assets_fase_daniel_5
+  - first:
+      213: 4204932448232446523
+    second: assets_fase_daniel_6
+  - first:
+      213: -8683138341997690947
+    second: assets_fase_daniel_7
+  - first:
+      213: -238516972842152625
+    second: assets_fase_daniel_8
+  - first:
+      213: 2476192550390906679
+    second: assets_fase_daniel_9
+  - first:
+      213: 4740489601073465567
+    second: assets_fase_daniel_10
+  - first:
+      213: 6060510070312614703
+    second: assets_fase_daniel_11
+  - first:
+      213: -1504815084474333826
+    second: assets_fase_daniel_12
+  - first:
+      213: -1144375921371919658
+    second: assets_fase_daniel_13
+  - first:
+      213: -7659041129177511557
+    second: assets_fase_daniel_14
+  - first:
+      213: 1273828654001663896
+    second: assets_fase_daniel_15
+  - first:
+      213: 8178101099517022395
+    second: assets_fase_daniel_16
+  - first:
+      213: 3089252950991868474
+    second: assets_fase_daniel_17
+  - first:
+      213: 5008644139934310367
+    second: assets_fase_daniel_18
+  - first:
+      213: 2824030601570468201
+    second: assets_fase_daniel_19
+  - first:
+      213: 735726011914282490
+    second: assets_fase_daniel_20
+  - first:
+      213: -2511449423794589622
+    second: assets_fase_daniel_21
+  - first:
+      213: -4109744283900704908
+    second: assets_fase_daniel_22
+  - first:
+      213: -6607726797854026138
+    second: assets_fase_daniel_23
+  - first:
+      213: -5622347454699207403
+    second: assets_fase_daniel_24
+  - first:
+      213: -3910231373689751674
+    second: assets_fase_daniel_25
+  - first:
+      213: 9134125754046671029
+    second: assets_fase_daniel_26
+  - first:
+      213: -1969474633294792511
+    second: assets_fase_daniel_27
+  - first:
+      213: -52160958724038243
+    second: assets_fase_daniel_28
+  - first:
+      213: 7609450410431663604
+    second: assets_fase_daniel_29
+  - first:
+      213: -3193260012775325678
+    second: assets_fase_daniel_30
+  - first:
+      213: 4679162705437711636
+    second: assets_fase_daniel_31
+  - first:
+      213: -1887881827422090639
+    second: assets_fase_daniel_32
+  - first:
+      213: -8424587889292145538
+    second: assets_fase_daniel_33
+  - first:
+      213: 7728489011967268547
+    second: assets_fase_daniel_34
+  - first:
+      213: 6506207058503193361
+    second: assets_fase_daniel_35
+  - first:
+      213: 3098711770706027292
+    second: assets_fase_daniel_36
+  - first:
+      213: 4946076115729672584
+    second: assets_fase_daniel_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: assets_fase_daniel_0
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1212
+        width: 174
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fbcccf6daa6ccc0800000000000000
+      internalID: -3691075004242542794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_1
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1271
+        width: 176
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2dc543c849612d20800000000000000
+      internalID: 3251996167172902190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_2
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 1212
+        width: 175
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04939b1d420e8150800000000000000
+      internalID: 5876637093963469835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_3
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 1287
+        width: 176
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8e7019b96e6dcb0800000000000000
+      internalID: -4839427193735485205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_4
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1271
+        width: 177
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1fc641111014880800000000000000
+      internalID: -8628614238196403756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_5
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 1271
+        width: 179
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e71a096c5afcac0800000000000000
+      internalID: -3832662485620392436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_6
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 1212
+        width: 201
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a986178cbea5a30800000000000000
+      internalID: 4204932448232446523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_7
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 1212
+        width: 201
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf37a5eeab4f7780800000000000000
+      internalID: -8683138341997690947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_8
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1212
+        width: 200
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d87d0b31e90bcf0800000000000000
+      internalID: -238516972842152625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_9
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 1212
+        width: 200
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73fb48151043d5220800000000000000
+      internalID: 2476192550390906679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_10
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 1212
+        width: 201
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8ca6d0d2a99c140800000000000000
+      internalID: 4740489601073465567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_11
+      rect:
+        serializedVersion: 2
+        x: 2413
+        y: 1212
+        width: 201
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b39aa8cc14b1450800000000000000
+      internalID: 6060510070312614703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_12
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 595
+        width: 566
+        height: 491
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75024d47a2dd1be0800000000000000
+      internalID: -1504815084474333826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_13
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 595
+        width: 281
+        height: 491
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dacd15a92c5e10f0800000000000000
+      internalID: -1144375921371919658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_14
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 595
+        width: 282
+        height: 491
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79844f1cae95b590800000000000000
+      internalID: -7659041129177511557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_15
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 856
+        width: 140
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fab7a696c8da110800000000000000
+      internalID: 1273828654001663896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_16
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 856
+        width: 205
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb091fdde937e7170800000000000000
+      internalID: 8178101099517022395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_17
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 856
+        width: 207
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32923df03b3fda20800000000000000
+      internalID: 3089252950991868474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_18
+      rect:
+        serializedVersion: 2
+        x: 2139
+        y: 595
+        width: 475
+        height: 492
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf502fee47428540800000000000000
+      internalID: 5008644139934310367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_19
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 595
+        width: 128
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961c079aed8f03720800000000000000
+      internalID: 2824030601570468201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_20
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 603
+        width: 205
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af56a28e8e2d53a00800000000000000
+      internalID: 735726011914282490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_21
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 603
+        width: 206
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a403d572e0a852dd0800000000000000
+      internalID: -2511449423794589622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_22
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 312
+        width: 138
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4770860295147f6c0800000000000000
+      internalID: -4109744283900704908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_23
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 502
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666d4119c73ac44a0800000000000000
+      internalID: -6607726797854026138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_24
+      rect:
+        serializedVersion: 2
+        x: 2228
+        y: 314
+        width: 90
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51505d647c869f1b0800000000000000
+      internalID: -5622347454699207403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_25
+      rect:
+        serializedVersion: 2
+        x: 2427
+        y: 313
+        width: 165
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68772ad68411cb9c0800000000000000
+      internalID: -3910231373689751674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_26
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 311
+        width: 439
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8e2b78afee2ce70800000000000000
+      internalID: 9134125754046671029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_27
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 305
+        width: 151
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8325871450ba4e0800000000000000
+      internalID: -1969474633294792511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_28
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 123
+        width: 193
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d912c1862efa64ff0800000000000000
+      internalID: -52160958724038243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_29
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 104
+        width: 183
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fdcab9e4d23a9960800000000000000
+      internalID: 7609450410431663604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_30
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 99
+        width: 182
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210411fdfe24fa3d0800000000000000
+      internalID: -3193260012775325678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_31
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 99
+        width: 217
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41dded770b9bfe040800000000000000
+      internalID: 4679162705437711636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_32
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 99
+        width: 439
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a479afa75ecc5e0800000000000000
+      internalID: -1887881827422090639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_33
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 93
+        width: 151
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c0fa733f9d51b80800000000000000
+      internalID: -8424587889292145538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_34
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 105
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c691d02fcb114b60800000000000000
+      internalID: 7728489011967268547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_35
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 90
+        width: 220
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113d83d29d0ba4a50800000000000000
+      internalID: 6506207058503193361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_36
+      rect:
+        serializedVersion: 2
+        x: 2228
+        y: 91
+        width: 90
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13214210f5d00b20800000000000000
+      internalID: 3098711770706027292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: assets_fase_daniel_37
+      rect:
+        serializedVersion: 2
+        x: 2387
+        y: 99
+        width: 226
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8896c16950ef3a440800000000000000
+      internalID: 4946076115729672584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

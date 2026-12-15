@@ -1,0 +1,7215 @@
+fileFormatVersion: 2
+guid: b4c263b1bfe4fcf4c9910f2043aa26e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5567996621153692753
+    second: aventuas_soso_logo_0
+  - first:
+      213: -4224131828696225833
+    second: aventuas_soso_logo_1
+  - first:
+      213: 1079764091957939253
+    second: aventuas_soso_logo_2
+  - first:
+      213: 6184020271493643030
+    second: aventuas_soso_logo_3
+  - first:
+      213: 2232925525282493455
+    second: aventuas_soso_logo_4
+  - first:
+      213: 120055141007460597
+    second: aventuas_soso_logo_5
+  - first:
+      213: 2812289748578979166
+    second: aventuas_soso_logo_6
+  - first:
+      213: 3567369814497824851
+    second: aventuas_soso_logo_7
+  - first:
+      213: -1693899021193564903
+    second: aventuas_soso_logo_8
+  - first:
+      213: 966596673568773011
+    second: aventuas_soso_logo_9
+  - first:
+      213: -1090844116332017469
+    second: aventuas_soso_logo_10
+  - first:
+      213: 8111896429972860265
+    second: aventuas_soso_logo_11
+  - first:
+      213: 5746531844752541259
+    second: aventuas_soso_logo_12
+  - first:
+      213: 6300300433676320912
+    second: aventuas_soso_logo_13
+  - first:
+      213: 4007923577680816073
+    second: aventuas_soso_logo_14
+  - first:
+      213: 5855627531219081313
+    second: aventuas_soso_logo_15
+  - first:
+      213: -2320448434322630279
+    second: aventuas_soso_logo_16
+  - first:
+      213: -1603532686211040562
+    second: aventuas_soso_logo_17
+  - first:
+      213: 5858215932794030127
+    second: aventuas_soso_logo_18
+  - first:
+      213: -544195718450982396
+    second: aventuas_soso_logo_19
+  - first:
+      213: 792368977526070071
+    second: aventuas_soso_logo_20
+  - first:
+      213: -1233503496840549215
+    second: aventuas_soso_logo_21
+  - first:
+      213: 8869771296441275245
+    second: aventuas_soso_logo_22
+  - first:
+      213: -1501269292101406506
+    second: aventuas_soso_logo_23
+  - first:
+      213: -7023665716267812269
+    second: aventuas_soso_logo_24
+  - first:
+      213: -7515397085130952934
+    second: aventuas_soso_logo_25
+  - first:
+      213: -1871374050356141888
+    second: aventuas_soso_logo_26
+  - first:
+      213: 6395950817195753078
+    second: aventuas_soso_logo_27
+  - first:
+      213: -5272286348250247785
+    second: aventuas_soso_logo_28
+  - first:
+      213: 1656731174883723952
+    second: aventuas_soso_logo_29
+  - first:
+      213: 5947842811710241140
+    second: aventuas_soso_logo_30
+  - first:
+      213: 3491547999711110403
+    second: aventuas_soso_logo_31
+  - first:
+      213: -6222431437185356737
+    second: aventuas_soso_logo_32
+  - first:
+      213: 8838917572403748507
+    second: aventuas_soso_logo_33
+  - first:
+      213: 7666267002790322835
+    second: aventuas_soso_logo_34
+  - first:
+      213: 1447726516676653638
+    second: aventuas_soso_logo_35
+  - first:
+      213: -2244122314510030875
+    second: aventuas_soso_logo_36
+  - first:
+      213: 782580359662201623
+    second: aventuas_soso_logo_37
+  - first:
+      213: -2760991128885785676
+    second: aventuas_soso_logo_38
+  - first:
+      213: -3552895862443541019
+    second: aventuas_soso_logo_39
+  - first:
+      213: 2574604095496116999
+    second: aventuas_soso_logo_40
+  - first:
+      213: 5036514435090488084
+    second: aventuas_soso_logo_41
+  - first:
+      213: 6406089570625754360
+    second: aventuas_soso_logo_42
+  - first:
+      213: -7304074675546032020
+    second: aventuas_soso_logo_43
+  - first:
+      213: 1186173226931610216
+    second: aventuas_soso_logo_44
+  - first:
+      213: -3931698476477106773
+    second: aventuas_soso_logo_45
+  - first:
+      213: -7229238884803935588
+    second: aventuas_soso_logo_46
+  - first:
+      213: -3141362945863113962
+    second: aventuas_soso_logo_47
+  - first:
+      213: -6862887211687289656
+    second: aventuas_soso_logo_48
+  - first:
+      213: -6406021242018249979
+    second: aventuas_soso_logo_49
+  - first:
+      213: 8642416143697083635
+    second: aventuas_soso_logo_50
+  - first:
+      213: -4725163070158936908
+    second: aventuas_soso_logo_51
+  - first:
+      213: -3777453973126391815
+    second: aventuas_soso_logo_52
+  - first:
+      213: -4364796669585358148
+    second: aventuas_soso_logo_53
+  - first:
+      213: -4451687502137213566
+    second: aventuas_soso_logo_54
+  - first:
+      213: 4591835900074296562
+    second: aventuas_soso_logo_55
+  - first:
+      213: -4347336028403164606
+    second: aventuas_soso_logo_56
+  - first:
+      213: 1793933290601948579
+    second: aventuas_soso_logo_57
+  - first:
+      213: 1599369857985981547
+    second: aventuas_soso_logo_58
+  - first:
+      213: 1435968819762428120
+    second: aventuas_soso_logo_59
+  - first:
+      213: -3366463144505872532
+    second: aventuas_soso_logo_60
+  - first:
+      213: -4091214861907818919
+    second: aventuas_soso_logo_61
+  - first:
+      213: -3183873304077611210
+    second: aventuas_soso_logo_62
+  - first:
+      213: -6286142210042575100
+    second: aventuas_soso_logo_63
+  - first:
+      213: -7400634503861736473
+    second: aventuas_soso_logo_64
+  - first:
+      213: -5272196537283764813
+    second: aventuas_soso_logo_65
+  - first:
+      213: 5336216581102662250
+    second: aventuas_soso_logo_66
+  - first:
+      213: -1835585891381723649
+    second: aventuas_soso_logo_67
+  - first:
+      213: 6803991054405609583
+    second: aventuas_soso_logo_68
+  - first:
+      213: 6299328462378492314
+    second: aventuas_soso_logo_69
+  - first:
+      213: -6298006491690477245
+    second: aventuas_soso_logo_70
+  - first:
+      213: -8471257852494976122
+    second: aventuas_soso_logo_71
+  - first:
+      213: 6752362542444990180
+    second: aventuas_soso_logo_72
+  - first:
+      213: 2337971491048050468
+    second: aventuas_soso_logo_73
+  - first:
+      213: -3504210690500720635
+    second: aventuas_soso_logo_74
+  - first:
+      213: 3003612848432794746
+    second: aventuas_soso_logo_75
+  - first:
+      213: 1470162635515546641
+    second: aventuas_soso_logo_76
+  - first:
+      213: -7019847696154096584
+    second: aventuas_soso_logo_77
+  - first:
+      213: 7430382230762230134
+    second: aventuas_soso_logo_78
+  - first:
+      213: 9108887631292575080
+    second: aventuas_soso_logo_79
+  - first:
+      213: -9087885550320866528
+    second: aventuas_soso_logo_80
+  - first:
+      213: -7093939149547333687
+    second: aventuas_soso_logo_81
+  - first:
+      213: 8395395995271394664
+    second: aventuas_soso_logo_82
+  - first:
+      213: -3981039210069411765
+    second: aventuas_soso_logo_83
+  - first:
+      213: 2732997087011250758
+    second: aventuas_soso_logo_84
+  - first:
+      213: 296287951105024850
+    second: aventuas_soso_logo_85
+  - first:
+      213: -599418998412746548
+    second: aventuas_soso_logo_86
+  - first:
+      213: 4753655211092476016
+    second: aventuas_soso_logo_87
+  - first:
+      213: 3232345348441531
+    second: aventuas_soso_logo_88
+  - first:
+      213: 796922373062568243
+    second: aventuas_soso_logo_89
+  - first:
+      213: -7382866207484039132
+    second: aventuas_soso_logo_90
+  - first:
+      213: 6923788027496269331
+    second: aventuas_soso_logo_91
+  - first:
+      213: 6066389408249353835
+    second: aventuas_soso_logo_92
+  - first:
+      213: -4315770461024256944
+    second: aventuas_soso_logo_93
+  - first:
+      213: -5981931210871099933
+    second: aventuas_soso_logo_94
+  - first:
+      213: 2759333463522271508
+    second: aventuas_soso_logo_95
+  - first:
+      213: -5174416793973120394
+    second: aventuas_soso_logo_96
+  - first:
+      213: 3079619333474179184
+    second: aventuas_soso_logo_97
+  - first:
+      213: 7677285190907762206
+    second: aventuas_soso_logo_98
+  - first:
+      213: 6350232302629629282
+    second: aventuas_soso_logo_99
+  - first:
+      213: -6122241183976214867
+    second: aventuas_soso_logo_100
+  - first:
+      213: 8636221826754589131
+    second: aventuas_soso_logo_101
+  - first:
+      213: 4521667067118642545
+    second: aventuas_soso_logo_102
+  - first:
+      213: 6127525273820338142
+    second: aventuas_soso_logo_103
+  - first:
+      213: -6933343375395104217
+    second: aventuas_soso_logo_104
+  - first:
+      213: -5217956417891893028
+    second: aventuas_soso_logo_105
+  - first:
+      213: -2561194315536006501
+    second: aventuas_soso_logo_106
+  - first:
+      213: 137611191406099813
+    second: aventuas_soso_logo_107
+  - first:
+      213: -4394693848401101023
+    second: aventuas_soso_logo_108
+  - first:
+      213: -3392631744534418864
+    second: aventuas_soso_logo_109
+  - first:
+      213: -4523716695438101226
+    second: aventuas_soso_logo_110
+  - first:
+      213: 597490228519513363
+    second: aventuas_soso_logo_111
+  - first:
+      213: -2238582311816865905
+    second: aventuas_soso_logo_112
+  - first:
+      213: -4056376472677092039
+    second: aventuas_soso_logo_113
+  - first:
+      213: -7373186991428016677
+    second: aventuas_soso_logo_114
+  - first:
+      213: 7716042620072328281
+    second: aventuas_soso_logo_115
+  - first:
+      213: -6748932256192584255
+    second: aventuas_soso_logo_116
+  - first:
+      213: 171311965386177175
+    second: aventuas_soso_logo_117
+  - first:
+      213: 3817129367894099544
+    second: aventuas_soso_logo_118
+  - first:
+      213: 5443993295255943897
+    second: aventuas_soso_logo_119
+  - first:
+      213: -9183577881678883465
+    second: aventuas_soso_logo_120
+  - first:
+      213: 6580709883024639333
+    second: aventuas_soso_logo_121
+  - first:
+      213: -4978169219521776579
+    second: aventuas_soso_logo_122
+  - first:
+      213: 6950219077471706003
+    second: aventuas_soso_logo_123
+  - first:
+      213: -6442607437982314672
+    second: aventuas_soso_logo_124
+  - first:
+      213: 6816806285408615148
+    second: aventuas_soso_logo_125
+  - first:
+      213: -2364638045382004374
+    second: aventuas_soso_logo_126
+  - first:
+      213: 3239038913304424386
+    second: aventuas_soso_logo_127
+  - first:
+      213: -88564804632363886
+    second: aventuas_soso_logo_128
+  - first:
+      213: -4702124046481473433
+    second: aventuas_soso_logo_129
+  - first:
+      213: 6255724536722466744
+    second: aventuas_soso_logo_130
+  - first:
+      213: -4048861857123186341
+    second: aventuas_soso_logo_131
+  - first:
+      213: 2736526757361592531
+    second: aventuas_soso_logo_132
+  - first:
+      213: 6711563948320188281
+    second: aventuas_soso_logo_133
+  - first:
+      213: -1930402930629489161
+    second: aventuas_soso_logo_134
+  - first:
+      213: 6072823209705525333
+    second: aventuas_soso_logo_135
+  - first:
+      213: 3889573440055769197
+    second: aventuas_soso_logo_136
+  - first:
+      213: -492008486350567638
+    second: aventuas_soso_logo_137
+  - first:
+      213: 7916851677224007339
+    second: aventuas_soso_logo_138
+  - first:
+      213: -4619145469904020910
+    second: aventuas_soso_logo_139
+  - first:
+      213: 2239761691170992649
+    second: aventuas_soso_logo_140
+  - first:
+      213: 7407560982140152900
+    second: aventuas_soso_logo_141
+  - first:
+      213: -422560880294084423
+    second: aventuas_soso_logo_142
+  - first:
+      213: 8587322613165063892
+    second: aventuas_soso_logo_143
+  - first:
+      213: -2524147112262671851
+    second: aventuas_soso_logo_144
+  - first:
+      213: 5909769416025117911
+    second: aventuas_soso_logo_145
+  - first:
+      213: 1851731574629299968
+    second: aventuas_soso_logo_146
+  - first:
+      213: -9195843275354766728
+    second: aventuas_soso_logo_147
+  - first:
+      213: -5661194274473650751
+    second: aventuas_soso_logo_148
+  - first:
+      213: -3344693431962136439
+    second: aventuas_soso_logo_149
+  - first:
+      213: -3845494330133210674
+    second: aventuas_soso_logo_150
+  - first:
+      213: 826038360742472212
+    second: aventuas_soso_logo_151
+  - first:
+      213: -1326165717900952342
+    second: aventuas_soso_logo_152
+  - first:
+      213: 2104231424212387490
+    second: aventuas_soso_logo_153
+  - first:
+      213: 5192542435134877615
+    second: aventuas_soso_logo_154
+  - first:
+      213: -2499721687461365263
+    second: aventuas_soso_logo_155
+  - first:
+      213: -6288996784081758792
+    second: aventuas_soso_logo_156
+  - first:
+      213: -6741225071667261923
+    second: aventuas_soso_logo_157
+  - first:
+      213: -5449667458898066108
+    second: aventuas_soso_logo_158
+  - first:
+      213: -5080156753286546484
+    second: aventuas_soso_logo_159
+  - first:
+      213: -1148756007815371168
+    second: aventuas_soso_logo_160
+  - first:
+      213: -6941797509606641729
+    second: aventuas_soso_logo_161
+  - first:
+      213: 3657623476598217931
+    second: aventuas_soso_logo_162
+  - first:
+      213: 785581292032163908
+    second: aventuas_soso_logo_163
+  - first:
+      213: -1887683382428600365
+    second: aventuas_soso_logo_164
+  - first:
+      213: -2933781133728478805
+    second: aventuas_soso_logo_165
+  - first:
+      213: 1327711088748713398
+    second: aventuas_soso_logo_166
+  - first:
+      213: -2721574637626023434
+    second: aventuas_soso_logo_167
+  - first:
+      213: 5955794057641834938
+    second: aventuas_soso_logo_168
+  - first:
+      213: 4817587311074785642
+    second: aventuas_soso_logo_169
+  - first:
+      213: 668814507301579981
+    second: aventuas_soso_logo_170
+  - first:
+      213: -7388156671201015568
+    second: aventuas_soso_logo_171
+  - first:
+      213: -6837952822996583998
+    second: aventuas_soso_logo_172
+  - first:
+      213: 4477747663120716814
+    second: aventuas_soso_logo_173
+  - first:
+      213: -8356645647086863672
+    second: aventuas_soso_logo_174
+  - first:
+      213: 3804135027158702518
+    second: aventuas_soso_logo_175
+  - first:
+      213: 5654220183736115564
+    second: aventuas_soso_logo_176
+  - first:
+      213: -2798987753598040384
+    second: aventuas_soso_logo_177
+  - first:
+      213: -714052438539011480
+    second: aventuas_soso_logo_178
+  - first:
+      213: 3000116122999710646
+    second: aventuas_soso_logo_179
+  - first:
+      213: 8842063945147645769
+    second: aventuas_soso_logo_180
+  - first:
+      213: -7134327872548416426
+    second: aventuas_soso_logo_181
+  - first:
+      213: 1533683857138913114
+    second: aventuas_soso_logo_182
+  - first:
+      213: -1776003275491364606
+    second: aventuas_soso_logo_183
+  - first:
+      213: 1822185159372264723
+    second: aventuas_soso_logo_184
+  - first:
+      213: -6366049465870275568
+    second: aventuas_soso_logo_185
+  - first:
+      213: 8389773115808809323
+    second: aventuas_soso_logo_186
+  - first:
+      213: 612851887682599065
+    second: aventuas_soso_logo_187
+  - first:
+      213: -3849871958992253207
+    second: aventuas_soso_logo_188
+  - first:
+      213: -422195385868845834
+    second: aventuas_soso_logo_189
+  - first:
+      213: 9080351552850504177
+    second: aventuas_soso_logo_190
+  - first:
+      213: 2272064851832616554
+    second: aventuas_soso_logo_191
+  - first:
+      213: -3080200516658153114
+    second: aventuas_soso_logo_192
+  - first:
+      213: 4548833411267432754
+    second: aventuas_soso_logo_193
+  - first:
+      213: -7957469265627709937
+    second: aventuas_soso_logo_194
+  - first:
+      213: -413873169335599349
+    second: aventuas_soso_logo_195
+  - first:
+      213: 5087488549132937541
+    second: aventuas_soso_logo_196
+  - first:
+      213: 4536826329371105624
+    second: aventuas_soso_logo_197
+  - first:
+      213: 3026802607152876193
+    second: aventuas_soso_logo_198
+  - first:
+      213: -8451721198864561452
+    second: aventuas_soso_logo_199
+  - first:
+      213: 6022810848387456988
+    second: aventuas_soso_logo_200
+  - first:
+      213: 2954455396849105219
+    second: aventuas_soso_logo_201
+  - first:
+      213: -7094237630597840523
+    second: aventuas_soso_logo_202
+  - first:
+      213: -6867516210525560830
+    second: aventuas_soso_logo_203
+  - first:
+      213: 490801480906372120
+    second: aventuas_soso_logo_204
+  - first:
+      213: -8785266578270006135
+    second: aventuas_soso_logo_205
+  - first:
+      213: -901639090878666837
+    second: aventuas_soso_logo_206
+  - first:
+      213: 8055170485589094546
+    second: aventuas_soso_logo_207
+  - first:
+      213: -4734545870407515294
+    second: aventuas_soso_logo_208
+  - first:
+      213: 6352218453041108615
+    second: aventuas_soso_logo_209
+  - first:
+      213: 7949233895673025894
+    second: aventuas_soso_logo_210
+  - first:
+      213: 6444803887132093170
+    second: aventuas_soso_logo_211
+  - first:
+      213: -5358647341311299268
+    second: aventuas_soso_logo_212
+  - first:
+      213: -1348648280484509481
+    second: aventuas_soso_logo_213
+  - first:
+      213: -1057928671771906807
+    second: aventuas_soso_logo_214
+  - first:
+      213: -5804477957523988821
+    second: aventuas_soso_logo_215
+  - first:
+      213: 8520246410093039746
+    second: aventuas_soso_logo_216
+  - first:
+      213: 8270435994122443289
+    second: aventuas_soso_logo_217
+  - first:
+      213: -7109119135703966449
+    second: aventuas_soso_logo_218
+  - first:
+      213: -6293583196423658369
+    second: aventuas_soso_logo_219
+  - first:
+      213: -7038810821205303608
+    second: aventuas_soso_logo_220
+  - first:
+      213: -7154731375035415190
+    second: aventuas_soso_logo_221
+  - first:
+      213: 7469893851893366790
+    second: aventuas_soso_logo_222
+  - first:
+      213: -215264384760392928
+    second: aventuas_soso_logo_223
+  - first:
+      213: -6422198118486875455
+    second: aventuas_soso_logo_224
+  - first:
+      213: 1041225942433581533
+    second: aventuas_soso_logo_225
+  - first:
+      213: 8380263293482458021
+    second: aventuas_soso_logo_226
+  - first:
+      213: -2218263352280114006
+    second: aventuas_soso_logo_227
+  - first:
+      213: -566926160453102966
+    second: aventuas_soso_logo_228
+  - first:
+      213: 8641949731107294482
+    second: aventuas_soso_logo_229
+  - first:
+      213: -639534096341816316
+    second: aventuas_soso_logo_230
+  - first:
+      213: 8085944438589911221
+    second: aventuas_soso_logo_231
+  - first:
+      213: -6008409466776358974
+    second: aventuas_soso_logo_232
+  - first:
+      213: 899997580230035147
+    second: aventuas_soso_logo_233
+  - first:
+      213: 7614774897418319929
+    second: aventuas_soso_logo_234
+  - first:
+      213: 5342108128523434632
+    second: aventuas_soso_logo_235
+  - first:
+      213: -5147445375962266508
+    second: aventuas_soso_logo_236
+  - first:
+      213: -7656504731963051647
+    second: aventuas_soso_logo_237
+  - first:
+      213: -788662135073786364
+    second: aventuas_soso_logo_238
+  - first:
+      213: -4475470401056046736
+    second: aventuas_soso_logo_239
+  - first:
+      213: 7451262983848873136
+    second: aventuas_soso_logo_240
+  - first:
+      213: -309099796926176546
+    second: aventuas_soso_logo_241
+  - first:
+      213: 7242778980826563097
+    second: aventuas_soso_logo_242
+  - first:
+      213: -6093885892749432978
+    second: aventuas_soso_logo_243
+  - first:
+      213: 5191297161881055666
+    second: aventuas_soso_logo_244
+  - first:
+      213: 2180333525250296274
+    second: aventuas_soso_logo_245
+  - first:
+      213: 7382579824923719581
+    second: aventuas_soso_logo_246
+  - first:
+      213: -8220952750269487771
+    second: aventuas_soso_logo_247
+  - first:
+      213: -7355540229325184151
+    second: aventuas_soso_logo_248
+  - first:
+      213: -5901621680791245486
+    second: aventuas_soso_logo_249
+  - first:
+      213: 8909658700692311097
+    second: aventuas_soso_logo_250
+  - first:
+      213: 8139165892999544218
+    second: aventuas_soso_logo_251
+  - first:
+      213: 1994538328818802619
+    second: aventuas_soso_logo_252
+  - first:
+      213: -4382859279246306949
+    second: aventuas_soso_logo_253
+  - first:
+      213: 1812924816263372613
+    second: aventuas_soso_logo_254
+  - first:
+      213: -602722380272467552
+    second: aventuas_soso_logo_255
+  - first:
+      213: 9167118445408422331
+    second: aventuas_soso_logo_256
+  - first:
+      213: -9125655151856692900
+    second: aventuas_soso_logo_257
+  - first:
+      213: 7636353932464450411
+    second: aventuas_soso_logo_258
+  - first:
+      213: -7427195416625932419
+    second: aventuas_soso_logo_259
+  - first:
+      213: -2863497434650606975
+    second: aventuas_soso_logo_260
+  - first:
+      213: -3819487450013007504
+    second: aventuas_soso_logo_261
+  - first:
+      213: 4039533288491367
+    second: aventuas_soso_logo_262
+  - first:
+      213: -7496978742130420081
+    second: aventuas_soso_logo_263
+  - first:
+      213: -7545320604479468889
+    second: aventuas_soso_logo_264
+  - first:
+      213: -753297336601332291
+    second: aventuas_soso_logo_265
+  - first:
+      213: -7605826936516943714
+    second: aventuas_soso_logo_266
+  - first:
+      213: -309438429271033456
+    second: aventuas_soso_logo_267
+  - first:
+      213: -6007095666287198251
+    second: aventuas_soso_logo_268
+  - first:
+      213: -667133901111893113
+    second: aventuas_soso_logo_269
+  - first:
+      213: -8195751483189120150
+    second: aventuas_soso_logo_270
+  - first:
+      213: 821474376663018488
+    second: aventuas_soso_logo_271
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: aventuas_soso_logo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 167
+        height: 1499
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ce07a2d6f754d40800000000000000
+      internalID: 5567996621153692753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1507
+        width: 36
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7e3227b7ed065c0800000000000000
+      internalID: -4224131828696225833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1515
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c006688b71cfe00800000000000000
+      internalID: 1079764091957939253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_3
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1441
+        width: 37
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b713e2cad02d550800000000000000
+      internalID: 6184020271493643030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_4
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1409
+        width: 75
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f049d584fe1fcfe10800000000000000
+      internalID: 2232925525282493455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_5
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 0
+        width: 2583
+        height: 1530
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f88531c3858aa100800000000000000
+      internalID: 120055141007460597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_6
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 1525
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5dc58d40a2470720800000000000000
+      internalID: 2812289748578979166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_7
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 1520
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350189f02f7d18130800000000000000
+      internalID: 3567369814497824851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_8
+      rect:
+        serializedVersion: 2
+        x: 2550
+        y: 1374
+        width: 170
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d206c90df0e78e0800000000000000
+      internalID: -1693899021193564903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_9
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1512
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3931429ad8a0a6d00800000000000000
+      internalID: 966596673568773011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_10
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1500
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c884b44e0b8cd0f0800000000000000
+      internalID: -1090844116332017469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_11
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 1509
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96daa4b03de339070800000000000000
+      internalID: 8111896429972860265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_12
+      rect:
+        serializedVersion: 2
+        x: 2657
+        y: 1508
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4602f03448cfbf40800000000000000
+      internalID: 5746531844752541259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_13
+      rect:
+        serializedVersion: 2
+        x: 2666
+        y: 1514
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090448f2dd92f6750800000000000000
+      internalID: 6300300433676320912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_14
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1446
+        width: 41
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7e39e42410f9730800000000000000
+      internalID: 4007923577680816073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_15
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1504
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1689f47173e534150800000000000000
+      internalID: 5855627531219081313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_16
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1498
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9799698717c1ccfd0800000000000000
+      internalID: -2320448434322630279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_17
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1503
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecab9ac848b1fb9e0800000000000000
+      internalID: -1603532686211040562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_18
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 1506
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28c8bb4a509c4150800000000000000
+      internalID: 5858215932794030127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_19
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1471
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402d07990e0a278f0800000000000000
+      internalID: -544195718450982396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_20
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1478
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b1b7c036f0ffa00800000000000000
+      internalID: 792368977526070071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_21
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1471
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aced91ea17b1eee0800000000000000
+      internalID: -1233503496840549215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_22
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1488
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6396530002c71b70800000000000000
+      internalID: 8869771296441275245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_23
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1474
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0f71c688b6a2be0800000000000000
+      internalID: -1501269292101406506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_24
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1478
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a74c87e3de68e90800000000000000
+      internalID: -7023665716267812269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_25
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1464
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f63ca5b22f3b790800000000000000
+      internalID: -7515397085130952934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_26
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 1467
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c063a6573b8706e0800000000000000
+      internalID: -1871374050356141888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1451
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e72db816bf2c850800000000000000
+      internalID: 6395950817195753078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_28
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1455
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d0762008315d6b0800000000000000
+      internalID: -5272286348250247785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_29
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1456
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba824fc934edf610800000000000000
+      internalID: 1656731174883723952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_30
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1459
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47979d3368bfa8250800000000000000
+      internalID: 5947842811710241140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_31
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1454
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305a10f1868747030800000000000000
+      internalID: 3491547999711110403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1441
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ce753639b75a9a0800000000000000
+      internalID: -6222431437185356737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1442
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e551693b42aaa70800000000000000
+      internalID: 8838917572403748507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_34
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1424
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392ad9ea83d046a60800000000000000
+      internalID: 7666267002790322835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_35
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1443
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642fc66b89b571410800000000000000
+      internalID: 1447726516676653638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_36
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1445
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e72a1315a64bd0e0800000000000000
+      internalID: -2244122314510030875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_37
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1431
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71becd9d0b84cda00800000000000000
+      internalID: 782580359662201623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_38
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1436
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb02c6523dfea9d0800000000000000
+      internalID: -2760991128885785676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_39
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1425
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edf813890491bec0800000000000000
+      internalID: -3552895862443541019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_40
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1410
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bdf45b8c4dab320800000000000000
+      internalID: 2574604095496116999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_41
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1232
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b12b1b13b45e540800000000000000
+      internalID: 5036514435090488084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_42
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1136
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f49b78068007e850800000000000000
+      internalID: 6406089570625754360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_43
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1137
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68f62ff7c6b2aa90800000000000000
+      internalID: -7304074675546032020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_44
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 705
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8626659e342267010800000000000000
+      internalID: 1186173226931610216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_45
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 517
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba533a1111dcf69c0800000000000000
+      internalID: -3931698476477106773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_46
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 398
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9202d259859cab90800000000000000
+      internalID: -7229238884803935588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_47
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 356
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613214d5b03a764d0800000000000000
+      internalID: -3141362945863113962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_48
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 366
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccdecd217022c0a0800000000000000
+      internalID: -6862887211687289656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_49
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 227
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50345e5fe9d3917a0800000000000000
+      internalID: -6406021242018249979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_50
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 223
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc7a2671b700f770800000000000000
+      internalID: 8642416143697083635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_51
+      rect:
+        serializedVersion: 2
+        x: 2481
+        y: 226
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4e1610939dc6eb0800000000000000
+      internalID: -4725163070158936908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_52
+      rect:
+        serializedVersion: 2
+        x: 2601
+        y: 204
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7d96010a9c39bc0800000000000000
+      internalID: -3777453973126391815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_53
+      rect:
+        serializedVersion: 2
+        x: 2596
+        y: 196
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb28e800e802d63c0800000000000000
+      internalID: -4364796669585358148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_54
+      rect:
+        serializedVersion: 2
+        x: 2509
+        y: 184
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28db0188dcd6832c0800000000000000
+      internalID: -4451687502137213566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_55
+      rect:
+        serializedVersion: 2
+        x: 2594
+        y: 186
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f480da2c6a79bf30800000000000000
+      internalID: 4591835900074296562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_56
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 184
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a95c35ae82ba3c0800000000000000
+      internalID: -4347336028403164606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_57
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 176
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5a319b2d455e810800000000000000
+      internalID: 1793933290601948579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_58
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 165
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ca8b9796a123610800000000000000
+      internalID: 1599369857985981547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_59
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 164
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8f97298069de310800000000000000
+      internalID: 1435968819762428120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_60
+      rect:
+        serializedVersion: 2
+        x: 2516
+        y: 166
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f684a3b9be741d0800000000000000
+      internalID: -3366463144505872532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_61
+      rect:
+        serializedVersion: 2
+        x: 2577
+        y: 161
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9568f2062c51937c0800000000000000
+      internalID: -4091214861907818919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_62
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 154
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fca9c491c90d3d0800000000000000
+      internalID: -3183873304077611210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_63
+      rect:
+        serializedVersion: 2
+        x: 2566
+        y: 148
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407c2d227f223c8a0800000000000000
+      internalID: -6286142210042575100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_64
+      rect:
+        serializedVersion: 2
+        x: 2573
+        y: 146
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb62d4012aab4990800000000000000
+      internalID: -7400634503861736473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_65
+      rect:
+        serializedVersion: 2
+        x: 2554
+        y: 145
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd1821ce2565d6b0800000000000000
+      internalID: -5272196537283764813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_66
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 132
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a627c2145bc0e0a40800000000000000
+      internalID: 5336216581102662250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_67
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 135
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd397d6b50b686e0800000000000000
+      internalID: -1835585891381723649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_68
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 127
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6828cc90d1ac6e50800000000000000
+      internalID: 6803991054405609583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_69
+      rect:
+        serializedVersion: 2
+        x: 2523
+        y: 133
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91e39b7cd5bb6750800000000000000
+      internalID: 6299328462378492314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_70
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 127
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3495fadc67cf898a0800000000000000
+      internalID: -6298006491690477245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_71
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b6c45addb007a80800000000000000
+      internalID: -8471257852494976122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_72
+      rect:
+        serializedVersion: 2
+        x: 2529
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee4611f4f535bd50800000000000000
+      internalID: 6752362542444990180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_73
+      rect:
+        serializedVersion: 2
+        x: 2619
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fc8ea1fa4227020800000000000000
+      internalID: 2337971491048050468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_74
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 110
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508049e61fa8e5fc0800000000000000
+      internalID: -3504210690500720635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_75
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 116
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7cc2a9c8f9fea920800000000000000
+      internalID: 3003612848432794746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_76
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 112
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cc4f3b021176410800000000000000
+      internalID: 1470162635515546641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_77
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 110
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c046d86bd749e90800000000000000
+      internalID: -7019847696154096584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_78
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 103
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67115f165450e1760800000000000000
+      internalID: 7430382230762230134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_79
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 90
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86da42a2a05496e70800000000000000
+      internalID: 9108887631292575080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_80
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 94
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b28bddd3851e180800000000000000
+      internalID: -9087885550320866528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_81
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 98
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c79ef4cde34d8d90800000000000000
+      internalID: -7093939149547333687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_82
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 96
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86573ee4d20728470800000000000000
+      internalID: 8395395995271394664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_83
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 101
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4839ee4ee180c8c0800000000000000
+      internalID: -3981039210069411765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_84
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 99
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642ab7fde5e8de520800000000000000
+      internalID: 2732997087011250758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_85
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 97
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253e7dc5250ac1400800000000000000
+      internalID: 296287951105024850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_86
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 98
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0ecf7c89f6ea7f0800000000000000
+      internalID: -599418998412746548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_87
+      rect:
+        serializedVersion: 2
+        x: 2641
+        y: 98
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0700ad18a3068f140800000000000000
+      internalID: 4753655211092476016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_88
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 84
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5094c0dcb7b0000800000000000000
+      internalID: 3232345348441531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_89
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 89
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339a4ff0dac3f0b00800000000000000
+      internalID: 796922373062568243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_90
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 86
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420bda6ec4aca8990800000000000000
+      internalID: -7382866207484039132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_91
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 91
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3168407f68c361060800000000000000
+      internalID: 6923788027496269331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_92
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 88
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6615e39605203450800000000000000
+      internalID: 6066389408249353835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_93
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 90
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c7682b1ad4b14c0800000000000000
+      internalID: -4315770461024256944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_94
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 91
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eda431e149ebfca0800000000000000
+      internalID: -5981931210871099933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_95
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 93
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411e71e5a2f1b4620800000000000000
+      internalID: 2759333463522271508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_96
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 89
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672aa635757c038b0800000000000000
+      internalID: -5174416793973120394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_97
+      rect:
+        serializedVersion: 2
+        x: 2570
+        y: 95
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078572f97710dba20800000000000000
+      internalID: 3079619333474179184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_98
+      rect:
+        serializedVersion: 2
+        x: 2580
+        y: 94
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e169c6384323b8a60800000000000000
+      internalID: 7677285190907762206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_99
+      rect:
+        serializedVersion: 2
+        x: 2631
+        y: 89
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d237f52ae802850800000000000000
+      internalID: 6350232302629629282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_100
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 81
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daea4d7841e690ba0800000000000000
+      internalID: -6122241183976214867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_101
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 83
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1be29aef50ad770800000000000000
+      internalID: 8636221826754589131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_102
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 85
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1756030ad3030ce30800000000000000
+      internalID: 4521667067118642545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_103
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 77
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed71a4285c7590550800000000000000
+      internalID: 6127525273820338142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_104
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 82
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a54cb3fe0d7cf90800000000000000
+      internalID: -6933343375395104217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_105
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 86
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0851aa8481697b0800000000000000
+      internalID: -5217956417891893028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_106
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 80
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b920abdf65fc47cd0800000000000000
+      internalID: -2561194315536006501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_107
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 82
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56df0e446a4e8e100800000000000000
+      internalID: 137611191406099813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_108
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 79
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f357d9a39e203c0800000000000000
+      internalID: -4394693848401101023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_109
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 88
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05aef4d3763fae0d0800000000000000
+      internalID: -3392631744534418864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_110
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 84
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61578e712a78831c0800000000000000
+      internalID: -4523716695438101226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_111
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 74
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d2cab7236ba4800800000000000000
+      internalID: 597490228519513363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_112
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 75
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87dea77f35fee0e0800000000000000
+      internalID: -2238582311816865905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_113
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 72
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93574d6f61bd4b7c0800000000000000
+      internalID: -4056376472677092039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_114
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 77
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5e6610f7d2da990800000000000000
+      internalID: -7373186991428016677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_115
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 74
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c7f21b1e3e41b60800000000000000
+      internalID: 7716042620072328281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_116
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 79
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c52770ded9f652a0800000000000000
+      internalID: -6748932256192584255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_117
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 73
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79afd9a235f906200800000000000000
+      internalID: 171311965386177175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_118
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 72
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8560a03afea29f430800000000000000
+      internalID: 3817129367894099544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_119
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dab65bfe03fc8b40800000000000000
+      internalID: 5443993295255943897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_120
+      rect:
+        serializedVersion: 2
+        x: 2641
+        y: 78
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7755563c2906d8080800000000000000
+      internalID: -9183577881678883465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_121
+      rect:
+        serializedVersion: 2
+        x: 2650
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5650693c5c0635b50800000000000000
+      internalID: 6580709883024639333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_122
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34fe96687df9eab0800000000000000
+      internalID: -4978169219521776579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_123
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 72
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b18d75d63247060800000000000000
+      internalID: 6950219077471706003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_124
+      rect:
+        serializedVersion: 2
+        x: 2703
+        y: 79
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f46c76ba24796a0800000000000000
+      internalID: -6442607437982314672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_125
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 66
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea3e6813392a9e50800000000000000
+      internalID: 6816806285408615148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_126
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 66
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61b1a2e93e1f2fd0800000000000000
+      internalID: -2364638045382004374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_127
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf6d210bb063fc20800000000000000
+      internalID: 3239038913304424386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_128
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 48
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c394887ca55cef0800000000000000
+      internalID: -88564804632363886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_129
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 67
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76046a7b713bebeb0800000000000000
+      internalID: -4702124046481473433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_130
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 64
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7a908625cc0d650800000000000000
+      internalID: 6255724536722466744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_131
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b594b8db79d8fc7c0800000000000000
+      internalID: -4048861857123186341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_132
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 70
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8a3ea46981af520800000000000000
+      internalID: 2736526757361592531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_133
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 63
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97761f20ad3442d50800000000000000
+      internalID: 6711563948320188281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_134
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 54
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdc47623c4d535e0800000000000000
+      internalID: -1930402930629489161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_135
+      rect:
+        serializedVersion: 2
+        x: 2612
+        y: 53
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550de36b880074450800000000000000
+      internalID: 6072823209705525333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_136
+      rect:
+        serializedVersion: 2
+        x: 2632
+        y: 65
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6871569f6a8af530800000000000000
+      internalID: 3889573440055769197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_137
+      rect:
+        serializedVersion: 2
+        x: 2638
+        y: 68
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27c89073e80c29f0800000000000000
+      internalID: -492008486350567638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_138
+      rect:
+        serializedVersion: 2
+        x: 2647
+        y: 63
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba67468b7ae4edd60800000000000000
+      internalID: 7916851677224007339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_139
+      rect:
+        serializedVersion: 2
+        x: 2668
+        y: 64
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a148c1baf75efb0800000000000000
+      internalID: -4619145469904020910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_140
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 52
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90276cf246b351f10800000000000000
+      internalID: 2239761691170992649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_141
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 55
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ce1806771fcc660800000000000000
+      internalID: 7407560982140152900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_142
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 54
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b048124e13c22af0800000000000000
+      internalID: -422560880294084423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_143
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 56
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4def1694b6c4c2770800000000000000
+      internalID: 8587322613165063892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_144
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 58
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51261cc239d68fcd0800000000000000
+      internalID: -2524147112262671851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_145
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 50
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d415aaf8f7b30250800000000000000
+      internalID: 5909769416025117911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_146
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 53
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00777256e0ca2b910800000000000000
+      internalID: 1851731574629299968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_147
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 53
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8728052434dc16080800000000000000
+      internalID: -9195843275354766728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_148
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 52
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5d5893dc56f61b0800000000000000
+      internalID: -5661194274473650751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_149
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 56
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98090596b034591d0800000000000000
+      internalID: -3344693431962136439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_150
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 52
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec991a2f74f02aac0800000000000000
+      internalID: -3845494330133210674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_151
+      rect:
+        serializedVersion: 2
+        x: 2593
+        y: 57
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41aa6e6338da67b00800000000000000
+      internalID: 826038360742472212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_152
+      rect:
+        serializedVersion: 2
+        x: 2635
+        y: 58
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec763f4e43889de0800000000000000
+      internalID: -1326165717900952342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_153
+      rect:
+        serializedVersion: 2
+        x: 2668
+        y: 51
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6c465e45bb33d10800000000000000
+      internalID: 2104231424212387490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_154
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 17
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf2b5f55dd9f0840800000000000000
+      internalID: 5192542435134877615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_155
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 49
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9768d8e543f4dd0800000000000000
+      internalID: -2499721687461365263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_156
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b59b33debef8b8a0800000000000000
+      internalID: -6288996784081758792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_157
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 46
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ec05c838b5272a0800000000000000
+      internalID: -6741225071667261923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_158
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 42
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4450068d154ee54b0800000000000000
+      internalID: -5449667458898066108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_159
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 43
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbbd054958af79b0800000000000000
+      internalID: -5080156753286546484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_160
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 30
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066a19c4f7cce00f0800000000000000
+      internalID: -1148756007815371168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_161
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 41
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf6439b1f7c9af90800000000000000
+      internalID: -6941797509606641729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_162
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 49
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc14cc4c2d72c230800000000000000
+      internalID: 3657623476598217931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_163
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 40
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44005cdd502f6ea00800000000000000
+      internalID: 785581292032163908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_164
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 48
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d77fed07f99dc5e0800000000000000
+      internalID: -1887683382428600365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_165
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 47
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba90f5b4a9d1947d0800000000000000
+      internalID: -2933781133728478805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_166
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 40
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5d631633afc6210800000000000000
+      internalID: 1327711088748713398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_167
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 32
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1a69e59460b3ad0800000000000000
+      internalID: -2721574637626023434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_168
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 45
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9bf19e32b37a250800000000000000
+      internalID: 5955794057641834938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_169
+      rect:
+        serializedVersion: 2
+        x: 2637
+        y: 43
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69ba0f72228bd240800000000000000
+      internalID: 4817587311074785642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_170
+      rect:
+        serializedVersion: 2
+        x: 2645
+        y: 30
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcca658304b184900800000000000000
+      internalID: 668814507301579981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_171
+      rect:
+        serializedVersion: 2
+        x: 2669
+        y: 31
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f88124d6aef77990800000000000000
+      internalID: -7388156671201015568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_172
+      rect:
+        serializedVersion: 2
+        x: 2673
+        y: 40
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9b862f226ba11a0800000000000000
+      internalID: -6837952822996583998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_173
+      rect:
+        serializedVersion: 2
+        x: 2684
+        y: 41
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04552686c7242e30800000000000000
+      internalID: 4477747663120716814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_174
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 35
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cab2933f0b370c80800000000000000
+      internalID: -8356645647086863672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_175
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 23
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b95a6be6a00bc430800000000000000
+      internalID: 3804135027158702518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_176
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 38
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c616f6dbc43d77e40800000000000000
+      internalID: 5654220183736115564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_177
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 10
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6ce10c77ff729d0800000000000000
+      internalID: -2798987753598040384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_178
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 29
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a71e1271d2716f0800000000000000
+      internalID: -714052438539011480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_179
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 31
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3e154f7bd82a920800000000000000
+      internalID: 3000116122999710646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_180
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 8
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f70d39f4255ba70800000000000000
+      internalID: 8842063945147645769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_181
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 31
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65455956996cdfc90800000000000000
+      internalID: -7134327872548416426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_182
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f048e975db84510800000000000000
+      internalID: 1533683857138913114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_183
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 31
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201386c3e6e5a57e0800000000000000
+      internalID: -1776003275491364606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_184
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 25
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3155f538fb3b94910800000000000000
+      internalID: 1822185159372264723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_185
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 36
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cac345dbf37a7a0800000000000000
+      internalID: -6366049465870275568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_186
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 31
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6108e9a2367e6470800000000000000
+      internalID: 8389773115808809323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_187
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 37
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998bf397b89418800800000000000000
+      internalID: 612851887682599065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_188
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 35
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee878dc9d1829ac0800000000000000
+      internalID: -3849871958992253207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_189
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 32
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc7a7f888f042af0800000000000000
+      internalID: -422195385868845834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_190
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 36
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f92257a0a3e30e70800000000000000
+      internalID: 9080351552850504177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_191
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 24
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a663220e1fef78f10800000000000000
+      internalID: 2272064851832616554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_192
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 35
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669bd9f13fde045d0800000000000000
+      internalID: -3080200516658153114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_193
+      rect:
+        serializedVersion: 2
+        x: 2607
+        y: 28
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231160503e3b02f30800000000000000
+      internalID: 4548833411267432754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_194
+      rect:
+        serializedVersion: 2
+        x: 2611
+        y: 36
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0efb270dd3619190800000000000000
+      internalID: -7957469265627709937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_195
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 38
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0fbfa79b80a14af0800000000000000
+      internalID: -413873169335599349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_196
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 31
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549afe971e36a9640800000000000000
+      internalID: 5087488549132937541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_197
+      rect:
+        serializedVersion: 2
+        x: 2623
+        y: 36
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859ddc9628b06fe30800000000000000
+      internalID: 4536826329371105624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_198
+      rect:
+        serializedVersion: 2
+        x: 2627
+        y: 29
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aac29c3fec510a20800000000000000
+      internalID: 3026802607152876193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_199
+      rect:
+        serializedVersion: 2
+        x: 2658
+        y: 32
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da0a09495475ba80800000000000000
+      internalID: -8451721198864561452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_200
+      rect:
+        serializedVersion: 2
+        x: 2681
+        y: 37
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfd08f6e82559350800000000000000
+      internalID: 6022810848387456988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_201
+      rect:
+        serializedVersion: 2
+        x: 2682
+        y: 26
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3493de1b785500920800000000000000
+      internalID: 2954455396849105219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_202
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 29
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571c10c36743c8d90800000000000000
+      internalID: -7094237630597840523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_203
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2002366646ea1b0a0800000000000000
+      internalID: -6867516210525560830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_204
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 27
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814f8a4b85dafc600800000000000000
+      internalID: 490801480906372120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_205
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 29
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984da19e796741680800000000000000
+      internalID: -8785266578270006135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_206
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 22
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba72290260cbc73f0800000000000000
+      internalID: -901639090878666837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_207
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 3
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290bfb6e0e6b9cf60800000000000000
+      internalID: 8055170485589094546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_208
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 19
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26341959d938b4eb0800000000000000
+      internalID: -4734545870407515294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_209
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 27
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786523d070d972850800000000000000
+      internalID: 6352218453041108615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_210
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 14
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665d51c7c1a515e60800000000000000
+      internalID: 7949233895673025894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_211
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 16
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2faa0934dfa807950800000000000000
+      internalID: 6444803887132093170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_212
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c317c8862a242a5b0800000000000000
+      internalID: -5358647341311299268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_213
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 22
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d887cac883a84de0800000000000000
+      internalID: -1348648280484509481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_214
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 26
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90da5596a7b7151f0800000000000000
+      internalID: -1057928671771906807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_215
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 22
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae92331d0a527fa0800000000000000
+      internalID: -5804477957523988821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_216
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 26
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2809460c7fefd3670800000000000000
+      internalID: 8520246410093039746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_217
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 25
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ad54fc7bd76c270800000000000000
+      internalID: 8270435994122443289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_218
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 25
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0dde62dfc5575d90800000000000000
+      internalID: -7109119135703966449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_219
+      rect:
+        serializedVersion: 2
+        x: 2588
+        y: 21
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74eccc7d63b8a8a0800000000000000
+      internalID: -6293583196423658369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_220
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 16
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ced1e0f9de115e90800000000000000
+      internalID: -7038810821205303608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_221
+      rect:
+        serializedVersion: 2
+        x: 2609
+        y: 18
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a650ca7c8b945bc90800000000000000
+      internalID: -7154731375035415190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_222
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 17
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6008aff81e46aa760800000000000000
+      internalID: 7469893851893366790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_223
+      rect:
+        serializedVersion: 2
+        x: 2620
+        y: 24
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023509dbe2a330df0800000000000000
+      internalID: -215264384760392928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_224
+      rect:
+        serializedVersion: 2
+        x: 2626
+        y: 24
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2686666d4cfd6a0800000000000000
+      internalID: -6422198118486875455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_225
+      rect:
+        serializedVersion: 2
+        x: 2628
+        y: 2
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9ccad5a7d237e00800000000000000
+      internalID: 1041225942433581533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_226
+      rect:
+        serializedVersion: 2
+        x: 2644
+        y: 27
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab544c901dac4470800000000000000
+      internalID: 8380263293482458021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_227
+      rect:
+        serializedVersion: 2
+        x: 2654
+        y: 24
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac9315eb352731e0800000000000000
+      internalID: -2218263352280114006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_228
+      rect:
+        serializedVersion: 2
+        x: 2655
+        y: 2
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82115829afd128f0800000000000000
+      internalID: -566926160453102966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_229
+      rect:
+        serializedVersion: 2
+        x: 2667
+        y: 24
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21dce615e7f5ee770800000000000000
+      internalID: 8641949731107294482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_230
+      rect:
+        serializedVersion: 2
+        x: 2678
+        y: 26
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cabc5b02bef17f0800000000000000
+      internalID: -639534096341816316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_231
+      rect:
+        serializedVersion: 2
+        x: 2681
+        y: 16
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b072bf20ab073070800000000000000
+      internalID: 8085944438589911221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_232
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 14
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf63b38c67dd9ca0800000000000000
+      internalID: -6008409466776358974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_233
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 8
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc68254e70f6d7c00800000000000000
+      internalID: 899997580230035147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_234
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 5
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9383e25ac6d1da960800000000000000
+      internalID: 7614774897418319929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_235
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 10
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88abd580a0bf22a40800000000000000
+      internalID: 5342108128523434632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_236
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 18
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474ca01f3b99098b0800000000000000
+      internalID: -5147445375962266508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_237
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 13
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181be3e1381aeb590800000000000000
+      internalID: -7656504731963051647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_238
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 12
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406302777fb1e05f0800000000000000
+      internalID: -788662135073786364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_239
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071874ed16fe3e1c0800000000000000
+      internalID: -4475470401056046736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_240
+      rect:
+        serializedVersion: 2
+        x: 2607
+        y: 0
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc44509434386760800000000000000
+      internalID: 7451262983848873136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_241
+      rect:
+        serializedVersion: 2
+        x: 2627
+        y: 11
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2e1145f5bd5bbf0800000000000000
+      internalID: -309099796926176546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_242
+      rect:
+        serializedVersion: 2
+        x: 2678
+        y: 5
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91245d2fb15838460800000000000000
+      internalID: 7242778980826563097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_243
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 2
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67e7ec311b2e6ba0800000000000000
+      internalID: -6093885892749432978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_244
+      rect:
+        serializedVersion: 2
+        x: 2703
+        y: 14
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1f96993413b0840800000000000000
+      internalID: 5191297161881055666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_245
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 6
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d94b601ac9124e10800000000000000
+      internalID: 2180333525250296274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_246
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d973b867c31347660800000000000000
+      internalID: 7382579824923719581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_247
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 9
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565aae4b70f49ed80800000000000000
+      internalID: -8220952750269487771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_248
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9632afbf12fdbe990800000000000000
+      internalID: -7355540229325184151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_249
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25da1b5795a391ea0800000000000000
+      internalID: -5901621680791245486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_250
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 4
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ccbb4026775ab70800000000000000
+      internalID: 8909658700692311097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_251
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d763ca14024f070800000000000000
+      internalID: 8139165892999544218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_252
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 0
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf5524ea060eab10800000000000000
+      internalID: 1994538328818802619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_253
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71dff7f4b4fc23c0800000000000000
+      internalID: -4382859279246306949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_254
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f5eddd38dc82910800000000000000
+      internalID: 1812924816263372613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_255
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 2
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a18ea14033b2a7f0800000000000000
+      internalID: -602722380272467552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_256
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 3
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9008818a5283f70800000000000000
+      internalID: 9167118445408422331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_257
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 4
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c515eda3df82b5180800000000000000
+      internalID: -9125655151856692900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_258
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 8
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b63b34177c9f960800000000000000
+      internalID: 7636353932464450411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_259
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 7
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d771a9a9e1d4de890800000000000000
+      internalID: -7427195416625932419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_260
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 2
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18288603140d248d0800000000000000
+      internalID: -2863497434650606975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_261
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 4
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07189e596647efac0800000000000000
+      internalID: -3819487450013007504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_262
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76908b22fe95e0000800000000000000
+      internalID: 4039533288491367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_263
+      rect:
+        serializedVersion: 2
+        x: 2637
+        y: 8
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8659a20e8165f790800000000000000
+      internalID: -7496978742130420081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_264
+      rect:
+        serializedVersion: 2
+        x: 2651
+        y: 0
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aac09513e2a94790800000000000000
+      internalID: -7545320604479468889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_265
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 0
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db531a14010cb85f0800000000000000
+      internalID: -753297336601332291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_266
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 0
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e906fc9d2bca27690800000000000000
+      internalID: -7605826936516943714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_267
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 0
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099f1775367a4bbf0800000000000000
+      internalID: -309438429271033456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_268
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 0
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dfb927815282aca0800000000000000
+      internalID: -6007095666287198251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_269
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 0
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783ea96604dddb6f0800000000000000
+      internalID: -667133901111893113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_270
+      rect:
+        serializedVersion: 2
+        x: 2672
+        y: 0
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63b121f277d24e80800000000000000
+      internalID: -8195751483189120150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aventuas_soso_logo_271
+      rect:
+        serializedVersion: 2
+        x: 2691
+        y: 0
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fba51dd796766b00800000000000000
+      internalID: 821474376663018488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      aventuas_soso_logo_0: 5567996621153692753
+      aventuas_soso_logo_1: -4224131828696225833
+      aventuas_soso_logo_10: -1090844116332017469
+      aventuas_soso_logo_100: -6122241183976214867
+      aventuas_soso_logo_101: 8636221826754589131
+      aventuas_soso_logo_102: 4521667067118642545
+      aventuas_soso_logo_103: 6127525273820338142
+      aventuas_soso_logo_104: -6933343375395104217
+      aventuas_soso_logo_105: -5217956417891893028
+      aventuas_soso_logo_106: -2561194315536006501
+      aventuas_soso_logo_107: 137611191406099813
+      aventuas_soso_logo_108: -4394693848401101023
+      aventuas_soso_logo_109: -3392631744534418864
+      aventuas_soso_logo_11: 8111896429972860265
+      aventuas_soso_logo_110: -4523716695438101226
+      aventuas_soso_logo_111: 597490228519513363
+      aventuas_soso_logo_112: -2238582311816865905
+      aventuas_soso_logo_113: -4056376472677092039
+      aventuas_soso_logo_114: -7373186991428016677
+      aventuas_soso_logo_115: 7716042620072328281
+      aventuas_soso_logo_116: -6748932256192584255
+      aventuas_soso_logo_117: 171311965386177175
+      aventuas_soso_logo_118: 3817129367894099544
+      aventuas_soso_logo_119: 5443993295255943897
+      aventuas_soso_logo_12: 5746531844752541259
+      aventuas_soso_logo_120: -9183577881678883465
+      aventuas_soso_logo_121: 6580709883024639333
+      aventuas_soso_logo_122: -4978169219521776579
+      aventuas_soso_logo_123: 6950219077471706003
+      aventuas_soso_logo_124: -6442607437982314672
+      aventuas_soso_logo_125: 6816806285408615148
+      aventuas_soso_logo_126: -2364638045382004374
+      aventuas_soso_logo_127: 3239038913304424386
+      aventuas_soso_logo_128: -88564804632363886
+      aventuas_soso_logo_129: -4702124046481473433
+      aventuas_soso_logo_13: 6300300433676320912
+      aventuas_soso_logo_130: 6255724536722466744
+      aventuas_soso_logo_131: -4048861857123186341
+      aventuas_soso_logo_132: 2736526757361592531
+      aventuas_soso_logo_133: 6711563948320188281
+      aventuas_soso_logo_134: -1930402930629489161
+      aventuas_soso_logo_135: 6072823209705525333
+      aventuas_soso_logo_136: 3889573440055769197
+      aventuas_soso_logo_137: -492008486350567638
+      aventuas_soso_logo_138: 7916851677224007339
+      aventuas_soso_logo_139: -4619145469904020910
+      aventuas_soso_logo_14: 4007923577680816073
+      aventuas_soso_logo_140: 2239761691170992649
+      aventuas_soso_logo_141: 7407560982140152900
+      aventuas_soso_logo_142: -422560880294084423
+      aventuas_soso_logo_143: 8587322613165063892
+      aventuas_soso_logo_144: -2524147112262671851
+      aventuas_soso_logo_145: 5909769416025117911
+      aventuas_soso_logo_146: 1851731574629299968
+      aventuas_soso_logo_147: -9195843275354766728
+      aventuas_soso_logo_148: -5661194274473650751
+      aventuas_soso_logo_149: -3344693431962136439
+      aventuas_soso_logo_15: 5855627531219081313
+      aventuas_soso_logo_150: -3845494330133210674
+      aventuas_soso_logo_151: 826038360742472212
+      aventuas_soso_logo_152: -1326165717900952342
+      aventuas_soso_logo_153: 2104231424212387490
+      aventuas_soso_logo_154: 5192542435134877615
+      aventuas_soso_logo_155: -2499721687461365263
+      aventuas_soso_logo_156: -6288996784081758792
+      aventuas_soso_logo_157: -6741225071667261923
+      aventuas_soso_logo_158: -5449667458898066108
+      aventuas_soso_logo_159: -5080156753286546484
+      aventuas_soso_logo_16: -2320448434322630279
+      aventuas_soso_logo_160: -1148756007815371168
+      aventuas_soso_logo_161: -6941797509606641729
+      aventuas_soso_logo_162: 3657623476598217931
+      aventuas_soso_logo_163: 785581292032163908
+      aventuas_soso_logo_164: -1887683382428600365
+      aventuas_soso_logo_165: -2933781133728478805
+      aventuas_soso_logo_166: 1327711088748713398
+      aventuas_soso_logo_167: -2721574637626023434
+      aventuas_soso_logo_168: 5955794057641834938
+      aventuas_soso_logo_169: 4817587311074785642
+      aventuas_soso_logo_17: -1603532686211040562
+      aventuas_soso_logo_170: 668814507301579981
+      aventuas_soso_logo_171: -7388156671201015568
+      aventuas_soso_logo_172: -6837952822996583998
+      aventuas_soso_logo_173: 4477747663120716814
+      aventuas_soso_logo_174: -8356645647086863672
+      aventuas_soso_logo_175: 3804135027158702518
+      aventuas_soso_logo_176: 5654220183736115564
+      aventuas_soso_logo_177: -2798987753598040384
+      aventuas_soso_logo_178: -714052438539011480
+      aventuas_soso_logo_179: 3000116122999710646
+      aventuas_soso_logo_18: 5858215932794030127
+      aventuas_soso_logo_180: 8842063945147645769
+      aventuas_soso_logo_181: -7134327872548416426
+      aventuas_soso_logo_182: 1533683857138913114
+      aventuas_soso_logo_183: -1776003275491364606
+      aventuas_soso_logo_184: 1822185159372264723
+      aventuas_soso_logo_185: -6366049465870275568
+      aventuas_soso_logo_186: 8389773115808809323
+      aventuas_soso_logo_187: 612851887682599065
+      aventuas_soso_logo_188: -3849871958992253207
+      aventuas_soso_logo_189: -422195385868845834
+      aventuas_soso_logo_19: -544195718450982396
+      aventuas_soso_logo_190: 9080351552850504177
+      aventuas_soso_logo_191: 2272064851832616554
+      aventuas_soso_logo_192: -3080200516658153114
+      aventuas_soso_logo_193: 4548833411267432754
+      aventuas_soso_logo_194: -7957469265627709937
+      aventuas_soso_logo_195: -413873169335599349
+      aventuas_soso_logo_196: 5087488549132937541
+      aventuas_soso_logo_197: 4536826329371105624
+      aventuas_soso_logo_198: 3026802607152876193
+      aventuas_soso_logo_199: -8451721198864561452
+      aventuas_soso_logo_2: 1079764091957939253
+      aventuas_soso_logo_20: 792368977526070071
+      aventuas_soso_logo_200: 6022810848387456988
+      aventuas_soso_logo_201: 2954455396849105219
+      aventuas_soso_logo_202: -7094237630597840523
+      aventuas_soso_logo_203: -6867516210525560830
+      aventuas_soso_logo_204: 490801480906372120
+      aventuas_soso_logo_205: -8785266578270006135
+      aventuas_soso_logo_206: -901639090878666837
+      aventuas_soso_logo_207: 8055170485589094546
+      aventuas_soso_logo_208: -4734545870407515294
+      aventuas_soso_logo_209: 6352218453041108615
+      aventuas_soso_logo_21: -1233503496840549215
+      aventuas_soso_logo_210: 7949233895673025894
+      aventuas_soso_logo_211: 6444803887132093170
+      aventuas_soso_logo_212: -5358647341311299268
+      aventuas_soso_logo_213: -1348648280484509481
+      aventuas_soso_logo_214: -1057928671771906807
+      aventuas_soso_logo_215: -5804477957523988821
+      aventuas_soso_logo_216: 8520246410093039746
+      aventuas_soso_logo_217: 8270435994122443289
+      aventuas_soso_logo_218: -7109119135703966449
+      aventuas_soso_logo_219: -6293583196423658369
+      aventuas_soso_logo_22: 8869771296441275245
+      aventuas_soso_logo_220: -7038810821205303608
+      aventuas_soso_logo_221: -7154731375035415190
+      aventuas_soso_logo_222: 7469893851893366790
+      aventuas_soso_logo_223: -215264384760392928
+      aventuas_soso_logo_224: -6422198118486875455
+      aventuas_soso_logo_225: 1041225942433581533
+      aventuas_soso_logo_226: 8380263293482458021
+      aventuas_soso_logo_227: -2218263352280114006
+      aventuas_soso_logo_228: -566926160453102966
+      aventuas_soso_logo_229: 8641949731107294482
+      aventuas_soso_logo_23: -1501269292101406506
+      aventuas_soso_logo_230: -639534096341816316
+      aventuas_soso_logo_231: 8085944438589911221
+      aventuas_soso_logo_232: -6008409466776358974
+      aventuas_soso_logo_233: 899997580230035147
+      aventuas_soso_logo_234: 7614774897418319929
+      aventuas_soso_logo_235: 5342108128523434632
+      aventuas_soso_logo_236: -5147445375962266508
+      aventuas_soso_logo_237: -7656504731963051647
+      aventuas_soso_logo_238: -788662135073786364
+      aventuas_soso_logo_239: -4475470401056046736
+      aventuas_soso_logo_24: -7023665716267812269
+      aventuas_soso_logo_240: 7451262983848873136
+      aventuas_soso_logo_241: -309099796926176546
+      aventuas_soso_logo_242: 7242778980826563097
+      aventuas_soso_logo_243: -6093885892749432978
+      aventuas_soso_logo_244: 5191297161881055666
+      aventuas_soso_logo_245: 2180333525250296274
+      aventuas_soso_logo_246: 7382579824923719581
+      aventuas_soso_logo_247: -8220952750269487771
+      aventuas_soso_logo_248: -7355540229325184151
+      aventuas_soso_logo_249: -5901621680791245486
+      aventuas_soso_logo_25: -7515397085130952934
+      aventuas_soso_logo_250: 8909658700692311097
+      aventuas_soso_logo_251: 8139165892999544218
+      aventuas_soso_logo_252: 1994538328818802619
+      aventuas_soso_logo_253: -4382859279246306949
+      aventuas_soso_logo_254: 1812924816263372613
+      aventuas_soso_logo_255: -602722380272467552
+      aventuas_soso_logo_256: 9167118445408422331
+      aventuas_soso_logo_257: -9125655151856692900
+      aventuas_soso_logo_258: 7636353932464450411
+      aventuas_soso_logo_259: -7427195416625932419
+      aventuas_soso_logo_26: -1871374050356141888
+      aventuas_soso_logo_260: -2863497434650606975
+      aventuas_soso_logo_261: -3819487450013007504
+      aventuas_soso_logo_262: 4039533288491367
+      aventuas_soso_logo_263: -7496978742130420081
+      aventuas_soso_logo_264: -7545320604479468889
+      aventuas_soso_logo_265: -753297336601332291
+      aventuas_soso_logo_266: -7605826936516943714
+      aventuas_soso_logo_267: -309438429271033456
+      aventuas_soso_logo_268: -6007095666287198251
+      aventuas_soso_logo_269: -667133901111893113
+      aventuas_soso_logo_27: 6395950817195753078
+      aventuas_soso_logo_270: -8195751483189120150
+      aventuas_soso_logo_271: 821474376663018488
+      aventuas_soso_logo_28: -5272286348250247785
+      aventuas_soso_logo_29: 1656731174883723952
+      aventuas_soso_logo_3: 6184020271493643030
+      aventuas_soso_logo_30: 5947842811710241140
+      aventuas_soso_logo_31: 3491547999711110403
+      aventuas_soso_logo_32: -6222431437185356737
+      aventuas_soso_logo_33: 8838917572403748507
+      aventuas_soso_logo_34: 7666267002790322835
+      aventuas_soso_logo_35: 1447726516676653638
+      aventuas_soso_logo_36: -2244122314510030875
+      aventuas_soso_logo_37: 782580359662201623
+      aventuas_soso_logo_38: -2760991128885785676
+      aventuas_soso_logo_39: -3552895862443541019
+      aventuas_soso_logo_4: 2232925525282493455
+      aventuas_soso_logo_40: 2574604095496116999
+      aventuas_soso_logo_41: 5036514435090488084
+      aventuas_soso_logo_42: 6406089570625754360
+      aventuas_soso_logo_43: -7304074675546032020
+      aventuas_soso_logo_44: 1186173226931610216
+      aventuas_soso_logo_45: -3931698476477106773
+      aventuas_soso_logo_46: -7229238884803935588
+      aventuas_soso_logo_47: -3141362945863113962
+      aventuas_soso_logo_48: -6862887211687289656
+      aventuas_soso_logo_49: -6406021242018249979
+      aventuas_soso_logo_5: 120055141007460597
+      aventuas_soso_logo_50: 8642416143697083635
+      aventuas_soso_logo_51: -4725163070158936908
+      aventuas_soso_logo_52: -3777453973126391815
+      aventuas_soso_logo_53: -4364796669585358148
+      aventuas_soso_logo_54: -4451687502137213566
+      aventuas_soso_logo_55: 4591835900074296562
+      aventuas_soso_logo_56: -4347336028403164606
+      aventuas_soso_logo_57: 1793933290601948579
+      aventuas_soso_logo_58: 1599369857985981547
+      aventuas_soso_logo_59: 1435968819762428120
+      aventuas_soso_logo_6: 2812289748578979166
+      aventuas_soso_logo_60: -3366463144505872532
+      aventuas_soso_logo_61: -4091214861907818919
+      aventuas_soso_logo_62: -3183873304077611210
+      aventuas_soso_logo_63: -6286142210042575100
+      aventuas_soso_logo_64: -7400634503861736473
+      aventuas_soso_logo_65: -5272196537283764813
+      aventuas_soso_logo_66: 5336216581102662250
+      aventuas_soso_logo_67: -1835585891381723649
+      aventuas_soso_logo_68: 6803991054405609583
+      aventuas_soso_logo_69: 6299328462378492314
+      aventuas_soso_logo_7: 3567369814497824851
+      aventuas_soso_logo_70: -6298006491690477245
+      aventuas_soso_logo_71: -8471257852494976122
+      aventuas_soso_logo_72: 6752362542444990180
+      aventuas_soso_logo_73: 2337971491048050468
+      aventuas_soso_logo_74: -3504210690500720635
+      aventuas_soso_logo_75: 3003612848432794746
+      aventuas_soso_logo_76: 1470162635515546641
+      aventuas_soso_logo_77: -7019847696154096584
+      aventuas_soso_logo_78: 7430382230762230134
+      aventuas_soso_logo_79: 9108887631292575080
+      aventuas_soso_logo_8: -1693899021193564903
+      aventuas_soso_logo_80: -9087885550320866528
+      aventuas_soso_logo_81: -7093939149547333687
+      aventuas_soso_logo_82: 8395395995271394664
+      aventuas_soso_logo_83: -3981039210069411765
+      aventuas_soso_logo_84: 2732997087011250758
+      aventuas_soso_logo_85: 296287951105024850
+      aventuas_soso_logo_86: -599418998412746548
+      aventuas_soso_logo_87: 4753655211092476016
+      aventuas_soso_logo_88: 3232345348441531
+      aventuas_soso_logo_89: 796922373062568243
+      aventuas_soso_logo_9: 966596673568773011
+      aventuas_soso_logo_90: -7382866207484039132
+      aventuas_soso_logo_91: 6923788027496269331
+      aventuas_soso_logo_92: 6066389408249353835
+      aventuas_soso_logo_93: -4315770461024256944
+      aventuas_soso_logo_94: -5981931210871099933
+      aventuas_soso_logo_95: 2759333463522271508
+      aventuas_soso_logo_96: -5174416793973120394
+      aventuas_soso_logo_97: 3079619333474179184
+      aventuas_soso_logo_98: 7677285190907762206
+      aventuas_soso_logo_99: 6350232302629629282
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
