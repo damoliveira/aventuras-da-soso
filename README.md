@@ -1,116 +1,150 @@
-# Aventuras da Soso
+<div align="center">
 
-**Aventuras da Soso** é um jogo de plataforma 2D desenvolvido na engine **Unity 6** com scripts em **C#** para a disciplina de *Game Development* do curso de Análise e Desenvolvimento de Sistemas do **Centro Universitário UniFECAF**.
+  <img src="Prints/menu.png" alt="Banner Aventuras da Soso" width="100%" />
 
-Com estética pixel art em estilo 16 bits, o jogo acompanha a pequena heroína **Sophia (Soso)** em uma jornada por três fases temáticas inspiradas em narrativas bíblicas. Em cada nível, o jogador deve superar obstáculos, desviar de inimigos e coletar cinco itens simbólicos para ajudar os personagens da história e desbloquear sequências ilustradas em formato de história em quadrinhos (HQ) seguidas de cenas de comemoração.
+  <br />
+  <br />
+
+  <h1>⚔️ Aventuras da Soso ⭐</h1>
+
+  <p>
+    <strong>Um jogo de plataforma 2D em pixel art 16 bits desenvolvido na Unity 6 com C#.</strong><br />
+    Embarque com Sophia (Soso) em três aventuras bíblicas repletas de desafios, coletáveis, cutscenes em HQ e muita ação!
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Unity-6_2D-1D4ED8?style=for-the-badge&logo=unity&logoColor=white" alt="Unity 6" />
+    <img src="https://img.shields.io/badge/C%23-Game_Logic-D62828?style=for-the-badge&logo=sharp&logoColor=white" alt="C#" />
+    <img src="https://img.shields.io/badge/Gênero-Plataforma_2D-F4B400?style=for-the-badge&logoColor=black" alt="Plataforma 2D" />
+    <img src="https://img.shields.io/badge/Arte-Pixel_Art_16--Bit-2E7D32?style=for-the-badge&logoColor=white" alt="Pixel Art" />
+  </p>
+
+  <p>
+    <a href="#-sobre-o-jogo">Sobre</a> •
+    <a href="#-galeria-de-gameplay">Galeria</a> •
+    <a href="#-as-3-fases">Fases</a> •
+    <a href="#-mecânicas-e-recursos">Mecânicas</a> •
+    <a href="#-controles">Controles</a> •
+    <a href="#-como-executar">Como Jogar</a>
+  </p>
+
+</div>
 
 ---
 
-## Capturas de Tela
+## 📖 Sobre o Jogo
 
-| Menu Inicial | Fase 1 – É o Golias |
+**Aventuras da Soso** é um jogo de plataforma 2D original desenvolvido para a disciplina de *Game Development* do curso de **Análise e Desenvolvimento de Sistemas (Centro Universitário UniFECAF)**.
+
+Acompanhando a pequena heroína **Sophia (Soso)**, o jogador percorre três mundos temáticos inspirados em narrativas clássicas — **Davi e Golias**, **Daniel na Cova dos Leões** e **Jonas e o Grande Peixe**. Em cada fase, é preciso dominar saltos, corridas e escaladas, desviar de obstáculos e inimigos, e reunir **5 itens simbólicos** para ajudar o personagem da história e desbloquear sequências exclusivas em **História em Quadrinhos (HQ)** com cena final de comemoração.
+
+> [!TIP]
+> O progresso do jogador é salvo automaticamente com `PlayerPrefs`, desbloqueando cada nova fase no Menu Principal conforme você conclui a anterior.
+
+---
+
+## 📸 Galeria de Gameplay
+
+<div align="center">
+
+| 🪨 Fase 1 — É o Golias | 🦁 Fase 2 — Xô Leão |
 | :---: | :---: |
-| ![Menu Inicial](Prints/menu.png) | ![Fase 1 - Davi](Prints/fase1.png) |
+| <img src="Prints/fase1.png" alt="Fase 1 - É o Golias" width="100%" /> | <img src="Prints/fase2.png" alt="Fase 2 - Xô Leão" width="100%" /> |
+| *Vale aberto, plataformas de pedra e coleta de pedras* | *Cova subterrânea com tochas, escadas e leões em patrulha* |
 
-| Fase 2 – Xô Leão | Fase 3 – Onde está Jonas? |
+| 🐋 Fase 3 — Onde está Jonas? | 🎞️ Cutscene em HQ |
 | :---: | :---: |
-| ![Fase 2 - Daniel](Prints/fase2.png) | ![Fase 3 - Jonas](Prints/fase3.png) |
+| <img src="Prints/fase3.png" alt="Fase 3 - Onde está Jonas?" width="100%" /> | <img src="Prints/cutecene.png" alt="Cutscene em HQ" width="100%" /> |
+| *Mar agitado, plataformas suspensas e a grande baleia* | *Quadros ilustrados desbloqueados ao completar a missão* |
 
-| Cutscene HQ |
-| :---: |
-| ![Cutscene HQ](Prints/cutscene.png) |
-
----
-
-## Fases e Progressão
-
-O jogo possui progressão linear com desbloqueio persistente via `PlayerPrefs`:
-
-1. **Fase 1 – É o Golias (Davi):** ambientada em campo aberto com plataformas de pedra e escadas. Introduz movimentação, pulo duplo, escalada básica e coleta de **5 Pedras** enquanto evita espinhos e Golias.
-2. **Fase 2 – Xô Leão (Daniel):** ambientada em cova subterrânea de múltiplos andares. Eleva o desafio com fosso central de espinhos, escalada sob pressão, **3 Leões em patrulha** e coleta de **5 Pergaminhos**.
-3. **Fase 3 – Onde está Jonas? (Jonas):** cenário marítimo tempestuoso com plataformas suspensas sobre o mar e a **Baleia gigante** ao centro. Exige domínio de pulo duplo e precisão para coletar **5 Estrelas** e chegar até Jonas.
+</div>
 
 ---
 
-## Mecânicas Implementadas
+## 🗺️ As 3 Fases
 
-- **Movimentação fluida:** caminhada horizontal com inversão automática do sprite (*flip*) e corrida (*sprint*) para saltos mais longos.
-- **Pulo e Pulo Duplo:** controle aéreo com até dois saltos consecutivos e detecção de solo dedicada (`Physics2D.OverlapCircle`).
-- **Escalada de Escadas:** transição automática de física (gravidade zerada ao escalar) e animação dedicada de costas.
-- **Coleta Dinâmica e Cutscenes:** contador de itens adaptado automaticamente à fase ativa (`PEDRAS`, `PERGAMINHOS` e `ESTRELAS`), disparando uma sequência de 3 quadros de HQ e animação de comemoração ao falar com o personagem final.
-- **Sistema de Vidas, Dano e Game Over:** 3 vidas exibidas por corações no HUD, feedback visual e sonoro ao sofrer dano e tela de *Game Over* com reinício rápido ou retorno ao menu.
-- **Áudio Completo:** trilha sonora contínua em loop, efeitos sonoros pontuais (pulo, coleta, conclusão de missão, dano e derrota), redução dinâmica de volume na celebração e botão de mudo (*mute*) no HUD.
+| Fase | Cenário | Coletáveis (5 un.) | Obstáculos & Inimigos | Foco de Habilidade |
+| :--- | :--- | :---: | :--- | :--- |
+| **1. É o Golias** | Vale de Elá / campo aberto | 🪨 Pedras | Espinhos e Golias | Movimentação, pulo duplo e escalada inicial |
+| **2. Xô Leão** | Cova subterrânea com múltiplos andares | 📜 Pergaminhos | Fosso de espinhos e 3 Leões em patrulha | Corrida, escalada sob pressão e timing |
+| **3. Onde está Jonas?** | Cenário costeiro tempestuoso | ⭐ Estrelas | Mar perigoso e Baleia gigante ao centro | Precisão aérea e plataformas espaçadas |
 
 ---
 
-## Controles
+## ⚙️ Mecânicas e Recursos
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏃 Movimentação & Física</h3>
+      <ul>
+        <li><strong>Caminhada e Corrida (Sprint):</strong> controle horizontal responsivo com inversão automática do sprite (<em>flip</em>) e aceleração no <code>Shift</code>.</li>
+        <li><strong>Pulo & Pulo Duplo:</strong> até 2 saltos consecutivos com verificação física dedicada de solo (<code>Physics2D.OverlapCircle</code>).</li>
+        <li><strong>Escalada de Escadas:</strong> gravidade anulada dinamicamente na zona da escada com animação exclusiva de costas.</li>
+        <li><strong>Colisões Suaves:</strong> terreno em <code>Tilemap</code> com <code>Composite Collider 2D</code> e limites de câmera por fase.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>❤️ HUD, Narrativa & Áudio</h3>
+      <ul>
+        <li><strong>HUD Minimalista:</strong> 3 corações de vida no topo esquerdo e contador dinâmico que adapta o rótulo automaticamente à fase (<code>PEDRAS</code>, <code>PERGAMINHOS</code> e <code>ESTRELAS</code>).</li>
+        <li><strong>Cutscenes em HQ:</strong> 3 quadros ilustrados em sequência + animação celebratória da Soso com cada herói.</li>
+        <li><strong>Sistema de Dano & Game Over:</strong> feedback visual e sonoro, retorno seguro e tela de reinício rápido.</li>
+        <li><strong>Trilha & SFX:</strong> música em loop com botão de mudo (<em>mute</em>), redução dinâmica de volume na comemoração e efeitos pontuais via <code>PlayOneShot</code>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎮 Controles
+
+<div align="center">
 
 | Ação | Teclas |
-| :--- | :--- |
-| **Mover para esquerda / direita** | `A` / `D` ou `Seta Esquerda` / `Seta Direita` |
-| **Correr (Sprint)** | Segurar `Shift` |
-| **Pular / Pulo Duplo** | `Espaço` |
-| **Subir / Descer escadas** | `W` / `S` ou `Seta Cima` / `Seta Baixo` |
-| **Silenciar / Ativar música** | Clique no botão de áudio no canto inferior direito |
+| :---: | :---: |
+| **Andar para Esquerda / Direita** | <kbd>A</kbd> <kbd>D</kbd> &nbsp;ou&nbsp; <kbd>←</kbd> <kbd>→</kbd> |
+| **Correr (Sprint)** | Segurar <kbd>Shift</kbd> |
+| **Pular / Pulo Duplo** | <kbd>Espaço</kbd> |
+| **Subir / Descer Escadas** | <kbd>W</kbd> <kbd>S</kbd> &nbsp;ou&nbsp; <kbd>↑</kbd> <kbd>↓</kbd> |
+| **Silenciar / Ativar Música** | Clique no ícone de áudio no canto inferior direito |
+
+</div>
 
 ---
 
-## Estrutura do Projeto
+## 🚀 Como Executar
 
-```text
-├── Assets/
-│   ├── Animations/       # Animation Clips e Animator Controllers (Player, inimigos e comemorações)
-│   ├── Audio/            # Trilhas sonoras e efeitos sonoros (SFX)
-│   ├── HQ/               # Quadros ilustrados das cutscenes de cada fase
-│   ├── Prefabs/          # Objetos reutilizáveis do jogo
-│   ├── Scenes/           # Cenas: Menu, Fase1, Fase2 e Fase3
-│   ├── Sprites/          # Spritesheets, personagens, cenários e UI
-│   └── _Scripts/         # Scripts em C# (PlayerController, CutsceneDavi, MenuManager, etc.)
-├── Packages/             # Manifestos de pacotes da Unity
-├── ProjectSettings/      # Configurações de física, input, tags, layers e Build Profiles
-├── Prints/               # Capturas de tela das fases e menus
-└── README.md             # Documentação do repositório
+### ▶️ Opção 1 — Jogar pelo Executável (Build)
+1. Baixe e extraia a pasta compactada (`.zip`) da entrega.
+2. Mantenha todos os arquivos e subpastas (`*_Data`, `UnityPlayer.dll`, `MonoBleedingEdge`) juntos na mesma pasta.
+3. Dê um duplo clique no arquivo **`.exe`** principal para jogar.
+
+### 🛠️ Opção 2 — Abrir no Editor da Unity
+1. Clone o repositório:
+   ```bash
+   git clone [https://github.com/damoliveira/aventuras-da-soso.git](https://github.com/damoliveira/aventuras-da-soso.git)
 
 
-
-
-
-Tecnologias Utilizadas
-Engine: Unity 6 (2D URP / Built-in 2D, Tilemap, Physics 2D, Animator, TextMeshPro)
-
-Linguagem: C#
-
-Versionamento: Git e GitHub
-
-Como Executar o Jogo
-Opção 1 — Executável (Build)
-Baixe e extraia a pasta compactada (.zip) do build do jogo.
-
-Mantenha todos os arquivos e subpastas (*_Data, UnityPlayer.dll, MonoBleedingEdge) no mesmo diretório.
-
-Execute o arquivo .exe principal para jogar.
-
-Opção 2 — Abrir o Projeto na Unity
-Clone este repositório:
-
-Bash
-git clone [https://github.com/SEU-USUARIO/aventuras-da-soso.git](https://github.com/SEU-USUARIO/aventuras-da-soso.git)
 Abra o Unity Hub, clique em Add > Add project from disk e selecione a pasta clonada.
 
 Abra o projeto na Unity 6 (a pasta Library será gerada automaticamente).
 
-Em Assets/Scenes, abra a cena Menu e clique no botão Play.
-
-Créditos e Informações Acadêmicas
-Desenvolvedor: Daniel de Oliveira Andrade
-
-Curso: Análise e Desenvolvimento de Sistemas — Centro Universitário UniFECAF
-
-Disciplina: Game Development
-
-Professor: Vitor Vieira
-
-Ano: 2026
+Em Assets/Scenes, abra a cena Menu e clique em Play.
 
 
-Só confira se os nomes das pastas dentro da sua pasta `Assets/` (`_Scripts`, `HQ`, `Anima
+aventuras-da-soso/
+├── Assets/
+│   ├── Animations/       # Animation Clips e Animator Controllers (Soso, inimigos e comemorações)
+│   ├── Audio/            # Trilhas sonoras e efeitos sonoros (SFX)
+│   ├── HQ/               # Quadros ilustrados das cutscenes
+│   ├── Prefabs/          # Objetos reutilizáveis do projeto
+│   ├── Scenes/           # Menu, Fase1, Fase2 e Fase3
+│   ├── Sprites/          # Spritesheets, personagens, cenários e UI
+│   └── _Scripts/         # Scripts C# (PlayerController, CutsceneDavi, MenuManager, etc.)
+├── Packages/             # Manifestos de pacotes da Unity
+├── ProjectSettings/      # Configurações de física, input, tags, layers e Build Profiles
+├── Prints/               # Capturas de tela do jogo
+├── .gitignore            # Ignora pastas temporárias e Library/ da Unity
+└── README.md             # Documentação principal
