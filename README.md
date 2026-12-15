@@ -113,38 +113,59 @@ Acompanhando a pequena heroína **Sophia (Soso)**, o jogador percorre três mund
 </div>
 
 ---
-
 ## 🚀 Como Executar
 
 ### ▶️ Opção 1 — Jogar pelo Executável (Build)
+
 1. Baixe e extraia a pasta compactada (`.zip`) da entrega.
 2. Mantenha todos os arquivos e subpastas (`*_Data`, `UnityPlayer.dll`, `MonoBleedingEdge`) juntos na mesma pasta.
 3. Dê um duplo clique no arquivo **`.exe`** principal para jogar.
 
 ### 🛠️ Opção 2 — Abrir no Editor da Unity
-1. Clone o repositório:
-   ```bash
-   git clone [https://github.com/damoliveira/aventuras-da-soso.git](https://github.com/damoliveira/aventuras-da-soso.git)
 
+1. Clone o repositório no terminal:
 
-Abra o Unity Hub, clique em Add > Add project from disk e selecione a pasta clonada.
+<pre><code>git clone [https://github.com/damoliveira/aventuras-da-soso.git](https://github.com/damoliveira/aventuras-da-soso.git)</code></pre>
 
-Abra o projeto na Unity 6 (a pasta Library será gerada automaticamente).
+2. Abra o **Unity Hub**, clique em **Add > Add project from disk** e selecione a pasta clonada.
+3. Abra o projeto na **Unity 6** *(a pasta `Library` será gerada automaticamente)*.
+4. Em `Assets/Scenes`, abra a cena **`Menu`** e clique no botão **Play**.
 
-Em Assets/Scenes, abra a cena Menu e clique em Play.
+<details>
+  <summary><strong>📂 Ver estrutura organizada do repositório</strong></summary>
 
+| Pasta / Arquivo | Descrição |
+| :--- | :--- |
+| `Assets/Animations` | Animation Clips e Animator Controllers (Soso, inimigos e comemorações) |
+| `Assets/Audio` | Trilhas sonoras e efeitos sonoros (SFX) |
+| `Assets/HQ` | Quadros ilustrados das cutscenes |
+| `Assets/Prefabs` | Objetos reutilizáveis do projeto |
+| `Assets/Scenes` | Cenas: `Menu`, `Fase1`, `Fase2` e `Fase3` |
+| `Assets/Sprites` | Spritesheets, personagens, cenários e UI |
+| `Assets/_Scripts` | Scripts C# (`PlayerController`, `CutsceneDavi`, `MenuManager`, etc.) |
+| `Packages/` | Manifestos de pacotes da Unity |
+| `ProjectSettings/` | Configurações de física, input, tags, layers e Build Profiles |
+| `Prints/` | Capturas de tela do jogo |
+| `.gitignore` | Ignora pastas temporárias e `Library/` da Unity |
 
-aventuras-da-soso/
-├── Assets/
-│   ├── Animations/       # Animation Clips e Animator Controllers (Soso, inimigos e comemorações)
-│   ├── Audio/            # Trilhas sonoras e efeitos sonoros (SFX)
-│   ├── HQ/               # Quadros ilustrados das cutscenes
-│   ├── Prefabs/          # Objetos reutilizáveis do projeto
-│   ├── Scenes/           # Menu, Fase1, Fase2 e Fase3
-│   ├── Sprites/          # Spritesheets, personagens, cenários e UI
-│   └── _Scripts/         # Scripts C# (PlayerController, CutsceneDavi, MenuManager, etc.)
-├── Packages/             # Manifestos de pacotes da Unity
-├── ProjectSettings/      # Configurações de física, input, tags, layers e Build Profiles
-├── Prints/               # Capturas de tela do jogo
-├── .gitignore            # Ignora pastas temporárias e Library/ da Unity
-└── README.md             # Documentação principal
+</details>
+
+---
+
+<div align="center">
+
+  <h3>🎓 Créditos Acadêmicos</h3>
+
+  <p>
+    Desenvolvido por <strong>Daniel de Oliveira Andrade</strong><br />
+    Análise e Desenvolvimento de Sistemas — <strong>Centro Universitário UniFECAF</strong><br />
+    Disciplina: <em>Game Development</em> • Professor: <strong>Vitor Vieira</strong> • 2026
+  </p>
+
+  <p>
+    <img src="[https://img.shields.io/badge/UniFECAF-ADS_2026-1D4ED8?style=flat-square](https://img.shields.io/badge/UniFECAF-ADS_2026-1D4ED8?style=flat-square)" alt="UniFECAF" />
+    <img src="[https://img.shields.io/badge/Game_Development-Unity_2D-D62828?style=flat-square](https://img.shields.io/badge/Game_Development-Unity_2D-D62828?style=flat-square)" alt="Game Development" />
+    <img src="[https://img.shields.io/badge/Status-Concluído-F4B400?style=flat-square](https://img.shields.io/badge/Status-Concluído-F4B400?style=flat-square)" alt="Concluído" />
+  </p>
+
+</div>
